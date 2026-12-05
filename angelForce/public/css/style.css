@@ -1,0 +1,140 @@
+/* NexusCorp Portail Interne - feuille de style (demo pedagogique) */
+
+:root {
+  --bg: #0e1320;
+  --panel: #161d2f;
+  --panel-2: #1c2540;
+  --border: #2b3654;
+  --text: #e9edf7;
+  --muted: #8fa0c2;
+  --accent: #4f7cff;
+  --accent-2: #7aa2ff;
+  --danger: #ff5d6c;
+  --ok: #35c98e;
+  --warn: #ffb547;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.hidden { display: none !important; }
+.muted { color: var(--muted); }
+.small { font-size: 0.8rem; }
+.text-danger { color: var(--danger); }
+
+/* Navigation */
+.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.7rem 1.4rem;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+}
+.nav-brand { font-weight: 700; color: var(--accent-2); font-size: 1.05rem; }
+.nav-brand small { color: var(--muted); font-weight: 400; margin-left: 0.4rem; }
+.nav-links { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.nav-links a { color: var(--muted); text-decoration: none; font-size: 0.92rem; }
+.nav-links a.active, .nav-links a:hover { color: var(--text); }
+.nav-user {
+  color: var(--accent-2); font-size: 0.85rem;
+  border: 1px solid var(--border); padding: 0.2rem 0.6rem; border-radius: 999px;
+}
+.btn-logout {
+  background: none; border: 1px solid var(--border); color: var(--muted);
+  padding: 0.25rem 0.7rem; border-radius: 6px; cursor: pointer; font-size: 0.85rem;
+}
+.btn-logout:hover { color: var(--danger); border-color: var(--danger); }
+
+/* Layout */
+.container {
+  max-width: 980px; margin: 1.6rem auto 4rem; padding: 0 1.2rem;
+  display: flex; flex-direction: column; gap: 1.2rem;
+}
+h2 { margin-bottom: 0.2rem; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem 1.3rem;
+}
+.card h3, .card h4 { margin-bottom: 0.7rem; }
+#announcements { display: flex; flex-direction: column; gap: 0.8rem; margin-top: 0.6rem; }
+.announce footer { color: var(--muted); font-size: 0.8rem; margin-top: 0.5rem; }
+
+/* Formulaires */
+label { display: block; margin-bottom: 0.8rem; color: var(--muted); font-size: 0.88rem; }
+input, textarea {
+  width: 100%; margin-top: 0.25rem;
+  background: var(--panel-2); color: var(--text);
+  border: 1px solid var(--border); border-radius: 8px;
+  padding: 0.55rem 0.7rem; font-size: 0.95rem;
+  font-family: inherit;
+}
+input:focus, textarea:focus { outline: 1px solid var(--accent); }
+.search-bar { display: flex; gap: 0.6rem; align-items: center; }
+.search-bar input { margin-top: 0; flex: 1; }
+
+/* Boutons */
+.btn {
+  display: inline-block; cursor: pointer;
+  background: var(--accent); color: #fff;
+  border: none; border-radius: 8px;
+  padding: 0.55rem 1rem; font-size: 0.92rem; text-decoration: none;
+}
+.btn:hover { background: var(--accent-2); }
+.btn-wide { width: 100%; margin-top: 0.4rem; }
+
+/* Tableaux */
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-weight: 600; }
+tr:hover td { background: rgba(79, 124, 255, 0.06); }
+td a { color: var(--accent-2); }
+
+/* Badges de confidentialite */
+.badge { font-size: 0.72rem; padding: 0.15rem 0.55rem; border-radius: 999px; border: 1px solid; white-space: nowrap; }
+.badge-public { color: var(--ok); border-color: var(--ok); }
+.badge-interne { color: var(--accent-2); border-color: var(--accent-2); }
+.badge-confidentiel { color: var(--warn); border-color: var(--warn); }
+.badge-secret { color: var(--danger); border-color: var(--danger); }
+
+/* Commentaires */
+.comment { border-left: 3px solid var(--border); padding: 0.3rem 0.8rem; margin: 0.6rem 0; }
+.comment p { margin-top: 0.15rem; }
+
+/* Stats admin */
+.grid-stats {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.8rem; margin: 0.8rem 0 1.4rem;
+}
+.stat { display: flex; flex-direction: column; gap: 0.3rem; }
+.stat span { color: var(--muted); font-size: 0.82rem; }
+.stat strong { font-size: 1.05rem; word-break: break-all; }
+
+/* Page de connexion */
+.login-page {
+  display: flex; align-items: center; justify-content: center; min-height: 100vh;
+  background: radial-gradient(1200px 600px at 50% -10%, #1a2647, var(--bg));
+}
+.login-card {
+  width: 360px; background: var(--panel);
+  border: 1px solid var(--border); border-radius: 14px;
+  padding: 2rem; text-align: center;
+}
+.login-card h1 { color: var(--accent-2); margin-bottom: 0.3rem; }
+.login-card form { text-align: left; margin-top: 1.4rem; }
+.login-card footer { margin-top: 1.2rem; }
+
+/* Divers */
+.doc-mini { list-style: none; }
+.doc-mini li { padding: 0.35rem 0; border-bottom: 1px dashed var(--border); }
+.bio {
+  margin-top: 0.6rem; padding: 0.6rem 0.8rem;
+  background: var(--panel-2); border-radius: 8px;
+}
+

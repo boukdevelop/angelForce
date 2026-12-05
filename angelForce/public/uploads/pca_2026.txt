@@ -1,0 +1,9 @@
+NEXUSCORP - DOCUMENT FICTIF (contenu de demonstration)
+=======================================================
+Titre   : Plan de continuite 2026 (PCA)
+Niveau  : secret
+Ref     : DIR-PCA-2026
+
+Ce document strategique factice accompagne le dossier n°7.
+Il sert de cible a l'exercice IDOR de l'equipe offensive.
+

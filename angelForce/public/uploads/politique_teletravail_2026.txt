@@ -1,0 +1,14 @@
+NEXUSCORP - DOCUMENT FICTIF (contenu de demonstration)
+=======================================================
+Titre   : Politique de teletravail 2026
+Niveau  : public
+Ref     : RH-POL-2026-01
+
+Ce fichier est en realite un simple fichier texte avec une extension .pdf,
+utilise comme document factice dans le laboratoire de formation.
+
+Contenu (fictif) :
+1. Trois jours de presence minimale par semaine au bureau.
+2. Demande de teletravail a formuler 48h a l'avance.
+3. Materiel fourni par l'entreprise, non cessible.
+

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NexusCorp - Connexion</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="login" class="login-page">
+  <!-- NOTE DEV : identifiants de test -> admin / admin123 (a retirer avant une vraie mise en production) -->
+  <main class="login-card">
+    <h1>◆ NexusCorp</h1>
+    <p class="muted">Portail interne - connexion</p>
+    <form id="login-form">
+      <label>Identifiant
+        <input id="username" required autocomplete="username">
+      </label>
+      <label>Mot de passe
+        <input id="password" type="password" required autocomplete="current-password">
+      </label>
+      <button class="btn btn-wide" type="submit">Se connecter</button>
+      <p id="login-error" class="text-danger"></p>
+    </form>
+    <footer class="muted small">Environnement de demonstration - donnees 100 % fictives.</footer>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>
+

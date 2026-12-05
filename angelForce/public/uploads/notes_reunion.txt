@@ -1,0 +1,12 @@
+Compte rendu rapide - reunion de synchronisation
+Date : semaine 48
+Participants : Kodesi, pkoffi, jdupont, mmartin
+
+Points :
+- Migration du serveur de fichiers : OK
+- Renouvellement des licences : a relancer
+- Café de l'etage 2 : toujours en panne (priorite haute)
+
+bla blab bla blaaa
+
+...........

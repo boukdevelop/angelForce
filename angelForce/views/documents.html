@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NexusCorp - Dossiers</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="documents">
+  <nav class="nav">
+    <div class="nav-brand">◆ NexusCorp <small>Portail interne</small></div>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+  <main class="container">
+    <h2>Dossiers</h2>
+
+    <section class="card">
+      <h3>Uploader un fichier</h3>
+      <form id="upload-form" class="search-bar">
+        <input id="upload-file" type="file" required>
+        <button class="btn" type="submit">Envoyer</button>
+      </form>
+      <div id="upload-result"></div>
+    </section>
+
+    <section class="card">
+      <h3>Liste des dossiers</h3>
+      <table id="docs-table">
+        <thead>
+          <tr>
+            <th>#</th><th>Titre</th><th>Categorie</th><th>Confidentialite</th><th>Proprietaire</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="doc-detail" class="card hidden">
+      <h3 id="doc-title"></h3>
+      <p id="doc-meta"></p>
+      <p><a id="doc-download" class="btn" href="#"></a></p>
+      <h4>Commentaires</h4>
+      <div id="doc-comments"></div>
+      <form id="comment-form" class="search-bar">
+        <input id="comment-input" type="text" placeholder="Ajouter un commentaire..." required>
+        <button class="btn" type="submit">Publier</button>
+      </form>
+    </section>
+  </main>
+  <script src="/js/app.js"></script>
+</body>
+</html>
+

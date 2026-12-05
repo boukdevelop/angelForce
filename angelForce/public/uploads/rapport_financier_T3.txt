@@ -1,0 +1,13 @@
+NEXUSCORP - DOCUMENT FICTIF (contenu de demonstration)
+=======================================================
+Titre   : Rapport financier T3
+Niveau  : confidentiel
+Ref     : FIN-RPT-T3-2026
+
+Chiffres trimestriels (entierement fictifs) :
+- Chiffre d'affaires : 4 210 000 (unites imaginaires)
+- Marge brute : 38 %
+- Depenses R&D : 640 000
+
+Document de laboratoire : aucune donnee reelle.
+
